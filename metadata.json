@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SkillSyncfinal",
+  "description": "A comprehensive project management hub connecting businesses with specialized freelancers, integrated logistics, and AI-driven project scoping.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ]
+}
